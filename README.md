@@ -32,6 +32,25 @@ Built in 24 hours by a team of five at [hackstage.ai](https://hackstage.ai).
 > [!NOTE]
 > **The crowd data is simulated.** No festival in Romania publishes visitor counts per zone. The map and the headline acts are real; the counts and set times are ours. See [About the data](#about-the-data).
 
+## My contribution (Alexia-Mihaela Burdușel)
+
+> This is my copy of the team project. I owned **the map** of the phone app ([`frontend/src/map`](frontend/src/map)): its design, everything drawn on it, and how you move on it.
+
+**Map design**
+- The whole festival map, drawn by hand after the official NIBIRU map: zones, alleys, trees, the Arena's palm trees, the Planet Museum's planets, one container per stand, the Costinești surroundings
+- **"You" = planet Nibiru**: the animated pink planet that marks you and moves with you while you walk
+- Map legend and a places list with codes per category (M1, B4…) and search
+
+**Routes and navigation**
+- Route design: dashed preview, solid line while navigating, destination pin, the full zones the route goes around
+- Routes that follow the real alleys, walk around the fountain and stop in front of the stand
+- Flow: tap a place → shortest route → "Take me there" starts the navigation
+- Proposed and designed the **queue time** shown for each stand and the **faster alternative nearby** (walk + queue = less total time)
+- Evacuation on the map: incident zone, exit gates with load and clearing time, your own way out
+- Landscape layout (like Google Maps / Waze)
+
+3D navigation and rain effects on the map: Alex.
+
 ## The problem
 
 At a festival with tens of thousands of visitors a day, people find out that a place is full only when they get there. Organizers see a crowd when it has already formed, and by then there is little time to react.
@@ -186,7 +205,7 @@ backend/.venv/bin/python -m pytest backend prediction
 | **Alex** | Team lead, backend, integration, Command Center |
 | **Vlad** | Prediction, evacuation, decision engine |
 | **Ada** | People detection on video |
-| **Alexia** | Map and navigation |
+| **Alexia** | Map design (everything drawn on the map, planet Nibiru), routes and navigation |
 | **Maria** | Phone interface, Romanian and English |
 
 We used Claude Code as an AI assistant during the build.
